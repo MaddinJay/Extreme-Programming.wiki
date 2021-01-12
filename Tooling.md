@@ -3,5 +3,4 @@ On two DINA4-Pages notice all ABAP OO Expressions. Use the minimal extensions of
 
 ## Concept Maps
 
-Include your examples via Hyperlinks
-Just use one example per branch
+Include your examples via Hyperlinks. Just use one example per branch
