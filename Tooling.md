@@ -4,3 +4,10 @@ On two DINA4-Pages notice all ABAP OO Expressions. Use the minimal extensions of
 ## Concept Maps
 
 Include your examples via Hyperlinks. Just use one example per branch
+
+## POMODORO Technic
+
+Is time management
+- Use units of 25 min/5 min, 3 blocks, than 15 min pause
+- No interruptions
+- Make Doing-List
