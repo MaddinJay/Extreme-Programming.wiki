@@ -5,4 +5,4 @@
 
 [Tooling](https://github.com/MaddinJay/Extreme-Programming/wiki/Tooling)
 
-[Doing](https://github.com/MaddinJay/Extreme-Programming/wiki/Doing)
+[Technics](https://github.com/MaddinJay/Extreme-Programming/wiki/Doing)
