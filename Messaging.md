@@ -1,1 +1,21 @@
-# IOSP
+# IOSP - Integration Operation Segregation Principle
+
+Differentiation between
+- Operations
+- Integrations 
+
+**Integrations** serve for...
+- organisation of program structure
+- include no logic
+- to be tested by regression tests (process logic) 
+- "caller" 
+
+**Operations** serve for...
+- smallest unit, that include only logic
+- no calls of operations
+- independent from program logic -> easy to test
+- connected by integrations
+- testable 
+
+
+
