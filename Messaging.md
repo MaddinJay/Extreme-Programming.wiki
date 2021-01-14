@@ -19,7 +19,7 @@ Differentiation between
 - connected by integrations
 - testable 
 
-=> **Leads to Clean Code**
+=> **Leads to Clean Code** by **OOFP** (Object Orientation and Functional Programming) and **Symmetrie**
 
 
 
