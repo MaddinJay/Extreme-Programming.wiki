@@ -17,6 +17,6 @@ Differentiation between
 - connected by integrations
 - testable 
 
-[IOSP](https://raw.githubusercontent.com/MaddinJay/Extreme-Programming/main/images/IOSP.png)
+![IOSP](https://raw.githubusercontent.com/MaddinJay/Extreme-Programming/main/images/IOSP.png)
 
 
