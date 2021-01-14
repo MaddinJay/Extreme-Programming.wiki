@@ -1,5 +1,7 @@
 # IOSP - Integration Operation Segregation Principle
 
+![IOSP](https://raw.githubusercontent.com/MaddinJay/Extreme-Programming/main/images/IOSP.png)
+
 Differentiation between
 - Operations
 - Integrations 
@@ -17,6 +19,6 @@ Differentiation between
 - connected by integrations
 - testable 
 
-![IOSP](https://raw.githubusercontent.com/MaddinJay/Extreme-Programming/main/images/IOSP.png)
+
 
 
